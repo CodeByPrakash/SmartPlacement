@@ -1,0 +1,122 @@
+.recruiter-view {
+    display: flex;
+    flex-direction: column;
+}
+
+.filters-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 1.5rem;
+    align-items: flex-end;
+}
+
+.filters-grid label {
+    font-weight: 700;
+    font-size: 0.95rem;
+    margin-bottom: 0.5rem;
+    display: block;
+    text-transform: uppercase;
+    color: var(--primary-color);
+}
+
+.search-input {
+    width: 100%;
+    padding: 0.75rem 1rem;
+    border-radius: 0;
+    border: 2px solid #000;
+    background: var(--surface-color);
+    color: var(--text-primary);
+    font-family: inherit;
+    font-size: 1rem;
+    transition: all var(--transition-fast);
+    box-shadow: 2px 2px 0px 0px #000;
+}
+
+.search-input:focus {
+    outline: none;
+    border-color: var(--primary-color);
+    box-shadow: 4px 4px 0px 0px #000;
+    transform: translate(-2px, -2px);
+}
+
+.candidates-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+    gap: 2.5rem;
+    margin-top: 1rem;
+}
+
+.candidate-card {
+    padding: 2rem;
+    display: flex;
+    flex-direction: column;
+    border-radius: 0;
+    border: 2px solid #000;
+    box-shadow: 4px 4px 0px 0px #000;
+    transition: transform var(--transition-normal);
+    background: var(--surface-color);
+}
+
+.candidate-card:hover {
+    transform: translate(-4px, -4px);
+    border-color: #000;
+    box-shadow: 8px 8px 0px 0px var(--primary-color);
+}
+
+.card-top {
+    display: flex;
+    gap: 1rem;
+    align-items: center;
+    margin-bottom: 1rem;
+    padding-bottom: 1rem;
+    border-bottom: 2px dashed #000;
+}
+
+.card-meta h3 {
+    margin: 0;
+    line-height: 1.2;
+    font-size: 1.4rem;
+}
+
+.avatar-small {
+    width: 50px;
+    height: 50px;
+    font-size: 1.5rem;
+    font-weight: bold;
+    border-radius: 0;
+    border: 2px solid #000;
+    background: var(--surface-color-light);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--primary-color);
+}
+
+.skills-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+}
+
+.score-meter {
+    height: 14px;
+    width: 100%;
+    background: var(--surface-color-light);
+    border: 2px solid #000;
+    margin-bottom: 0.5rem;
+    border-radius: 0;
+}
+
+.meter-fill {
+    height: 100%;
+    border-right: 2px solid #000;
+    transition: width 1s ease-in-out;
+}
+
+.score-text {
+    font-size: 0.9rem;
+    font-weight: 800;
+    display: block;
+    text-align: right;
+    text-transform: uppercase;
+}

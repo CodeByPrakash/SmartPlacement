@@ -1,0 +1,191 @@
+.learning-roadmap-view {
+    display: flex;
+    flex-direction: column;
+}
+
+.roadmap-timeline {
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+    position: relative;
+    padding-left: 20px;
+}
+
+/* Vertical Line */
+.roadmap-timeline::before {
+    content: '';
+    position: absolute;
+    left: 31px;
+    /* 20px padding + 11px half-marker */
+    top: 10px;
+    bottom: 0;
+    width: 2px;
+    background: var(--glass-border);
+    z-index: 1;
+}
+
+.roadmap-node {
+    display: flex;
+    gap: 2rem;
+    position: relative;
+    z-index: 2;
+}
+
+.node-marker {
+    width: 24px;
+    height: 24px;
+    border-radius: 0;
+    background-color: var(--surface-color);
+    border: 2px solid var(--text-secondary);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 24px;
+    transition: all var(--transition-normal);
+}
+
+.roadmap-node.active .node-marker {
+    border-color: var(--primary-color);
+    box-shadow: 4px 4px 0px 0px #000;
+}
+
+.roadmap-node.active .inner-dot {
+    width: 10px;
+    height: 10px;
+    background-color: var(--primary-color);
+    border-radius: 0;
+}
+
+.node-content {
+    flex: 1;
+    padding: 1.5rem;
+    background: var(--surface-color);
+    border: 2px solid #000;
+    box-shadow: 4px 4px 0px 0px #000;
+}
+
+.node-content:hover {
+    transform: translate(-2px, -2px);
+    box-shadow: 6px 6px 0px 0px #000;
+    transition: transform var(--transition-fast);
+}
+
+.node-header {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 0.5rem;
+}
+
+.week-label {
+    font-weight: 600;
+    color: var(--primary-light);
+    font-size: 0.9rem;
+}
+
+.node-content h3 {
+    font-size: 1.25rem;
+    margin-bottom: 1rem;
+}
+
+.module-list {
+    list-style: none;
+    padding: 0;
+    margin-bottom: 1.5rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+
+.module-list li {
+    color: var(--text-secondary);
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.bullet {
+    width: 6px;
+    height: 6px;
+    background-color: var(--text-secondary);
+    border-radius: 0;
+    display: inline-block;
+}
+
+.roadmap-node.active .bullet {
+    background-color: var(--primary-light);
+}
+
+.status-badge {
+    font-size: 0.75rem;
+    padding: 0.2rem 0.6rem;
+    border-radius: 0;
+    font-weight: 600;
+    text-transform: uppercase;
+    border: 1px solid #000;
+}
+
+.status-badge.in-progress {
+    background-color: var(--primary-light);
+    color: #000;
+}
+
+.status-badge.not-started {
+    background-color: var(--surface-color-light);
+    color: #000;
+}
+
+.status-badge.locked {
+    background-color: var(--danger);
+    color: #fff;
+}
+
+.course-progress {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+
+.course-progress span {
+    font-size: 0.85rem;
+    color: var(--text-secondary);
+    text-align: right;
+}
+
+.course-progress .progress-bar-fill {
+    background: var(--primary-color);
+}
+
+/* Generator Form specific styles */
+.profile-form {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 1.5rem;
+    margin-top: 1rem;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+
+.form-group label {
+    font-weight: 600;
+    font-size: 0.9rem;
+}
+
+.form-group select {
+    padding: 0.75rem;
+    border: 2px solid #000;
+    background: var(--surface-color-light);
+    font-family: inherit;
+    font-size: 1rem;
+    border-radius: 0;
+    cursor: pointer;
+}
+
+.form-group select:focus {
+    outline: none;
+    border-color: var(--primary-color);
+    box-shadow: 2px 2px 0px 0px #000;
+}

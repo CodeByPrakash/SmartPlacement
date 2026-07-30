@@ -1,0 +1,169 @@
+.student-dashboard {
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+}
+
+.stats-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 1.5rem;
+}
+
+.stat-card {
+    padding: 1.5rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.stat-card h3 {
+    font-size: 1.1rem;
+    color: var(--text-secondary);
+    font-weight: 500;
+    margin-bottom: 1.5rem;
+}
+
+/* Legacy solid pie/square for score visualization */
+.score-circle {
+    width: 120px;
+    height: 120px;
+    border-radius: 0;
+    background: conic-gradient(var(--warning) calc(var(--score) * 1%), var(--surface-color-light) 0);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    margin-bottom: 1rem;
+    border: 2px solid #000;
+}
+
+.score-circle::before {
+    content: '';
+    position: absolute;
+    inset: 15px;
+    background-color: var(--surface-color);
+    border-radius: 0;
+    border: 2px solid #000;
+}
+
+.score-circle.success {
+    background: conic-gradient(var(--success) calc(var(--score) * 1%), var(--surface-color-light) 0);
+}
+
+.score-circle span {
+    position: relative;
+    font-size: 2rem;
+    font-weight: 700;
+    color: var(--text-primary);
+}
+
+.text-center {
+    text-align: center;
+}
+
+.text-warning {
+    color: var(--warning);
+}
+
+.text-success {
+    color: var(--success);
+}
+
+.mt-2 {
+    margin-top: 2rem;
+}
+
+.status-text {
+    font-weight: 600;
+    font-size: 0.9rem;
+}
+
+.assessment-list {
+    list-style: none;
+    width: 100%;
+}
+
+.assessment-list li {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem 0;
+    border-bottom: 1px solid var(--glass-border);
+}
+
+.assessment-list li:last-child {
+    border-bottom: none;
+    padding-bottom: 0;
+}
+
+.assessment-info {
+    display: flex;
+    flex-direction: column;
+    gap: 0.25rem;
+}
+
+.assessment-info strong {
+    font-size: 1rem;
+    color: var(--text-primary);
+}
+
+.assessment-info span {
+    font-size: 0.85rem;
+    color: var(--text-secondary);
+}
+
+.recent-activity {
+    padding: 2rem;
+}
+
+.activity-timeline {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+    margin-top: 1.5rem;
+}
+
+.timeline-item {
+    display: flex;
+    gap: 1rem;
+}
+
+.timeline-dot {
+    width: 12px;
+    height: 12px;
+    border-radius: 0;
+    margin-top: 6px;
+    flex-shrink: 0;
+    border: 1px solid #000;
+}
+
+.bg-success {
+    background-color: var(--success);
+}
+
+.bg-warning {
+    background-color: var(--warning);
+}
+
+.timeline-content {
+    display: flex;
+    flex-direction: column;
+}
+
+.timeline-content strong {
+    color: var(--text-primary);
+    margin-bottom: 0.25rem;
+}
+
+.timeline-content p {
+    color: var(--text-secondary);
+    font-size: 0.95rem;
+    margin-bottom: 0.25rem;
+}
+
+.timestamp {
+    font-size: 0.8rem;
+    color: var(--text-secondary);
+    opacity: 0.7;
+}

@@ -1,0 +1,136 @@
+.prediction-view {
+    display: flex;
+    flex-direction: column;
+}
+
+.upload-zone {
+    padding: 4rem 2rem;
+    border: 4px dashed #000;
+    background: var(--surface-color-light);
+    border-radius: 0;
+    transition: all var(--transition-fast);
+}
+
+.upload-zone:hover {
+    border-color: var(--primary-color);
+    background: #fff;
+}
+
+.upload-icon {
+    font-size: 4rem;
+    margin-bottom: 1rem;
+}
+
+.analyzing-state {
+    padding: 4rem 2rem;
+    border: 2px solid #000;
+    box-shadow: 6px 6px 0px 0px #000;
+}
+
+.spinner {
+    width: 60px;
+    height: 60px;
+    border: 6px solid var(--surface-color-light);
+    border-top: 6px solid var(--primary-color);
+    border-radius: 50%;
+    margin: 0 auto;
+    animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+    0% {
+        transform: rotate(0deg);
+    }
+
+    100% {
+        transform: rotate(360deg);
+    }
+}
+
+.results-view {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+
+.dash-grid {
+    display: grid;
+    grid-template-columns: 1fr 2fr;
+    gap: 1.5rem;
+}
+
+@media (max-width: 1024px) {
+    .dash-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+.pie-chart-container {
+    padding: 1rem;
+    display: flex;
+    justify-content: center;
+}
+
+.success-chart {
+    background: conic-gradient(var(--success) calc(var(--val) * 1%), var(--surface-color-light) 0);
+    border-color: #000;
+}
+
+.success-chart span {
+    color: var(--success);
+}
+
+.factor-graphs {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+    margin-top: 1.5rem;
+}
+
+.bar-group {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+
+.bar-label {
+    width: 120px;
+    font-weight: 600;
+    flex-shrink: 0;
+}
+
+.bar-track {
+    flex: 1;
+    height: 24px;
+    background: var(--surface-color-light);
+    border: 2px solid #000;
+    position: relative;
+    box-shadow: 2px 2px 0px 0px #000;
+}
+
+.bar-fill {
+    height: 100%;
+    border-right: 2px solid #000;
+    transition: width var(--transition-slow);
+}
+
+.badge {
+    padding: 0.25rem 0.5rem;
+    font-size: 0.75rem;
+    font-weight: bold;
+    text-transform: uppercase;
+    border: 2px solid #000;
+    box-shadow: 2px 2px 0px 0px #000;
+}
+
+.flex-row {
+    display: flex;
+}
+
+.justify-between {
+    justify-content: space-between;
+}
+
+.items-center {
+    align-items: center;
+}

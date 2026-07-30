@@ -1,0 +1,150 @@
+.space-y-2 {
+    gap: 2rem;
+    display: flex;
+    flex-direction: column;
+}
+
+.mb-1 {
+    margin-bottom: 1rem;
+}
+
+.mb-2 {
+    margin-bottom: 2rem;
+}
+
+.mt-2 {
+    margin-top: 2rem;
+}
+
+.p-2 {
+    padding: 2rem;
+}
+
+.text-secondary {
+    color: var(--text-secondary);
+}
+
+.flex-col {
+    display: flex;
+    flex-direction: column;
+}
+
+.items-center {
+    align-items: center;
+}
+
+.justify-center {
+    justify-content: center;
+}
+
+.text-center {
+    text-align: center;
+}
+
+.dash-grid {
+    display: grid;
+    grid-template-columns: 1fr 2fr;
+    gap: 1.5rem;
+}
+
+@media (max-width: 1024px) {
+    .dash-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* Pie Chart (Legacy Blocky Style) */
+.pie-chart-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 1rem;
+}
+
+.pie-chart {
+    width: 160px;
+    height: 160px;
+    border-radius: 0;
+    border: 4px solid #000;
+    background: conic-gradient(var(--primary-color) calc(var(--val) * 1%), var(--surface-color-light) 0);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 6px 6px 0px 0px #000;
+}
+
+.pie-chart span {
+    background: var(--surface-color);
+    width: 60%;
+    height: 60%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.5rem;
+    font-weight: 700;
+    border: 2px solid #000;
+    color: #000;
+}
+
+/* Bar Graph */
+.bar-graph-container {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+
+.bar-group {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    padding-bottom: 1rem;
+    border-bottom: 2px dashed var(--glass-border);
+}
+
+.bar-group:last-child {
+    border-bottom: none;
+    padding-bottom: 0;
+}
+
+.bar-label {
+    width: 120px;
+    font-weight: 600;
+    flex-shrink: 0;
+}
+
+.bar-track {
+    flex: 1;
+    height: 24px;
+    background: var(--surface-color-light);
+    border: 2px solid #000;
+    position: relative;
+    box-shadow: 2px 2px 0px 0px #000;
+}
+
+.bar-fill {
+    height: 100%;
+    background: var(--primary-color);
+    border-right: 2px solid #000;
+    transition: width var(--transition-slow);
+}
+
+.target-marker {
+    position: absolute;
+    top: -4px;
+    bottom: -4px;
+    width: 4px;
+    background-color: var(--danger);
+    z-index: 10;
+}
+
+.badge {
+    padding: 0.25rem 0.75rem;
+    border-radius: 0;
+    font-size: 0.75rem;
+    font-weight: bold;
+    text-transform: uppercase;
+    background-color: var(--surface-color-light);
+    color: var(--text-primary);
+    border: 2px solid #000;
+    box-shadow: 2px 2px 0px 0px #000;
+}
